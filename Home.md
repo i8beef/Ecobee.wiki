@@ -17,16 +17,16 @@ Ecobees servers seem to not handle Expect: 100-continue headers correctly. Micro
 
 As such, any app that uses this will likely need to put the following in its app.config or web.config in order to turn this HttpClient feature off globally:
 
-`<?xml version="1.0" encoding="utf-8" ?>`
-`<configuration>`
-  `...`
-  `<startup>`
-    `<supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5.2" />`
-  `</startup>`
-  `<system.net>`
-    `<settings>`
-      `<servicePointManager expect100Continue="false" />`
-    `</settings>`
-  `</system.net>`
-  `...`
-`</configuration>`
+`<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  ...
+  <startup>
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5.2" />
+  </startup>
+  <system.net>
+    <settings>
+      <servicePointManager expect100Continue="false" />
+    </settings>
+  </system.net>
+  ...
+</configuration>`
