@@ -11,7 +11,7 @@ In the event that a refresh token is not utilized within a year, reauthorization
 
 For more information about auth, and the structure of the API calls that this library facilitates, please see [Ecobee's API documentation](https://www.ecobee.com/home/developer/api/documentation/v1/auth/auth-intro.shtml).
 
-# Usage
+## Usage
 
 The test application will show the basics of usage. Callers will need to implement async methods for storing and retrieving tokens as management of these tokens needs to be application specific. 
 
@@ -19,11 +19,11 @@ The test application will show the basics of usage. Callers will need to impleme
 2. Or can implement a static variable to store the current token while running plus a write / read to filesystem (like the test app).
 3. Or any other number of scenarios. 
 
-# Custom Timeouts
+## Custom Timeouts
 
 A custom timeout value for HttpClient calls can be passed in the constructor as a TimeSpan if desired. Default is the same as HttpClient, 100 seconds.
 
-# ServicePointManager
+## ServicePointManager
 
 Ecobees servers seem to not handle Expect: 100-continue headers correctly. Microsoft's HttpClient conveniently always puts this on requests and there's no way to change this per request.
 
